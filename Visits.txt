@@ -1,0 +1,21 @@
+VisitID	PatientID	DoctorID	VisitDate	Diagnosis
+1	1	1	2024-01-10	Nadciœnienie
+2	2	2	2024-01-11	Tr¹dzik
+3	1	3	2024-01-15	Uraz kolana
+4	3	1	2024-01-20	Ból w klatce piersiowej
+5	4	2	2024-01-22	Wysypka alergiczna
+6	5	4	2024-01-23	Migrena
+7	6	5	2024-01-24	Problemy tarczycy
+8	7	6	2024-01-25	Zaburzenia trawienia
+9	8	7	2024-01-26	Astma
+10	9	8	2024-01-27	Zaburzenia wzroku
+11	10	9	2024-01-28	Próchnica
+12	11	10	2024-01-29	Z³amanie rêki
+13	12	11	2024-01-30	Ból stawów
+14	13	12	2024-02-01	Zapalenie ucha
+15	14	13	2024-02-02	Grypa
+16	15	14	2024-02-03	Depresja
+17	16	15	2024-02-04	Tr¹dzik
+18	17	16	2024-02-05	Skrêcenie kostki
+19	18	17	2024-02-06	Nadciœnienie
+20	19	18	2024-02-07	Problemy z tarczyc¹
